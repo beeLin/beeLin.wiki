@@ -24,5 +24,21 @@ ios-turtles is (initially) focused on providing two specific security features. 
 | The ability to disable and/or clear browsing history stored locally
 | Not planned
 
+| Go Back Button / Go Forward Button
+| The ability to go back one page or forward one page
+| Please?
+
+| Refresh Button
+| Refresh page
+| Please, too?
+
+| Home Button
+| Goes back to default page (Google, IXQuick, Bing...)
+| Would be nice
+
+| Search Bar
+| The ability to search the web
+| Difficult? Doable?
+
 |===
 
