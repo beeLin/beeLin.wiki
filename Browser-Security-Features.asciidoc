@@ -1,0 +1,28 @@
+= Browser Security Features
+
+ios-turtles is (initially) focused on providing two specific security features. This page contains a (partial) listing of security-related features that ideally would be present in all browsers.
+
+== Feature Matrix
+
+[options="header",frame="all"]
+|===
+| Feature | Description | Implementation Status
+
+| .bit name resolution
+| Resolve .bit domain names without relying on registrars or the DNS hierarchy
+| Planned, easy
+
+| namecoin SSL certificate verification
+| Protects against man-in-the-middle attacks via compromised certificate authorities. Allows usage of self-signed SSL certificates.
+| Planned, difficulty TBD
+
+| Cookie blocking
+| The ability to block cookies to all sites, certain sites, or certain conditions
+| Not planned
+
+| Private History
+| The ability to disable and/or clear browsing history stored locally
+| Not planned
+
+|===
+
